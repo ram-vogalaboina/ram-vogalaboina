@@ -45,6 +45,13 @@ I enjoy turning ideas into practical applications, exploring new technologies, a
 ###  Career Goals
 
 Aspiring to contribute to real-world software projects, gain industry experience, and grow as a Software Engineer through continuous learning and hands-on development.
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ram-vogalaboina&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ram-vogalaboina&layout=compact&theme=tokyonight)
 
 ###  Let's Connect
 
