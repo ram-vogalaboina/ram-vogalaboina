@@ -55,15 +55,16 @@ Aspiring to contribute to real-world software projects, gain industry experience
 ---
 
 ## 📊 GitHub Stats
+### 📊 GitHub Statistics
 
-
-&lt;img src="https://github-readme-stats.vercel.app/api?username=ram-vogalaboina&show_icons=true&theme=tokyonight" alt="GitHub Stats" /&gt;
-
-&lt;img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ram-vogalaboina&layout=compact&theme=tokyonight" alt="Top Languages" /&gt;
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ram-vogalaboina&show_icons=true&theme=tokyonight" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ram-vogalaboina&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ram-vogalaboina&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ram-vogalaboina&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
+
 ### 🤝 Let's Connect
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ram-vogalaboina-b51a45387/)
