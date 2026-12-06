@@ -1,10 +1,12 @@
 # Hi there, I'm Ram! 👋
 
-### B.Tech CSE (AI & ML) Student | Aspiring Software Engineer
+### B.Tech CSE (AI & ML) Student at SR University | Aspiring Software Engineer | Full Stack Development & AI/ML Enthusiast
 
-I'm a Computer Science and Engineering student specializing in Artificial Intelligence & Machine Learning, with a strong interest in Software Development, Full Stack Engineering, and emerging technologies.
+I am a Computer Science and Engineering undergraduate at SR University, specializing in Artificial Intelligence & Machine Learning, with a strong interest in software engineering, full-stack development, and emerging technologies.
 
-I enjoy turning ideas into practical applications, exploring new technologies, and continuously improving my programming and problem-solving skills.
+My interests lie in building software applications, developing efficient frontend and backend solutions, working with databases, and exploring the practical applications of artificial intelligence. I am continuously strengthening my technical foundation in Python, JavaScript, web technologies, and modern development tools.
+
+Driven by curiosity and a commitment to continuous improvement, I focus on developing my programming abilities, sharpening my problem-solving skills, and gaining practical experience through hands-on learning. My goal is to contribute to meaningful technology projects and grow into a well-rounded Software Engineer.
 
 ### 💻 Technical Skills
 
