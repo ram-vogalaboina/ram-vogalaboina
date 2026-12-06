@@ -11,7 +11,7 @@ My interests lie in building software applications, developing efficient fronten
 
 Driven by curiosity and a commitment to continuous improvement, I focus on developing my programming abilities, sharpening my problem-solving skills, and gaining practical experience through hands-on learning. My goal is to contribute to meaningful technology projects and grow into a well-rounded Software Engineer.
 
-### 💻 Technical Skills
+### Technical Skills
 
 - **Programming Languages:** Python, JavaScript (ES6+), SQL
 - **Frontend Development:** HTML5, CSS3, Responsive Web Design, DOM Manipulation
@@ -33,14 +33,6 @@ Driven by curiosity and a commitment to continuous improvement, I focus on devel
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-### 🎯 Areas of Interest
-
-- Full Stack Development
-- Software Engineering
-- Backend Development
-- Artificial Intelligence & Machine Learning
-- Web Application Development
-
 ### 🌱 Currently Learning & Improving
 
 - Advanced JavaScript and modern web technologies
@@ -48,7 +40,7 @@ Driven by curiosity and a commitment to continuous improvement, I focus on devel
 - Database management and optimization
 - Software development and problem-solving
 
-### 🚀 Career Goals
+### Career Goals
 
 Aspiring to contribute to real-world software projects, gain industry experience, and grow as a Software Engineer through continuous learning and hands-on development.
 
