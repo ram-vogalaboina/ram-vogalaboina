@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="Ram Vogalaboina GitHub Banner">
+</p>
 # Hi there, I'm Ram! 👋
 
 ### B.Tech CSE (AI & ML) Student at SR University | Aspiring Software Engineer | Full Stack Development & AI/ML Enthusiast
