@@ -48,12 +48,11 @@ Aspiring to contribute to real-world software projects, gain industry experience
 ---
 
 ### 📊 GitHub Statistics
+### 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ram-vogalaboina&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ram-vogalaboina&layout=compact&theme=tokyonight)
-
-###  Let's Connect
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ram-vogalaboina-b51a45387/)
 - **GitHub:** [Explore my repositories](https://github.com/ram-vogalaboina)
