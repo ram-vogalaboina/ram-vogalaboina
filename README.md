@@ -1,15 +1,21 @@
 <p align="center">
   <img src="github-banner.png" width="100%" alt="Ram Vogalaboina GitHub Banner">
 </p>
-# Hi there, I'm Ram! 👋
+Hi there, I'm Ram! 👋
 
 ### B.Tech CSE (AI & ML) Student at SR University | Aspiring Software Engineer | Full Stack Development & AI/ML Enthusiast
 
-I am a Computer Science and Engineering undergraduate at SR University, specializing in Artificial Intelligence & Machine Learning, with a strong interest in software engineering, full-stack development, and emerging technologies.
+Ram Vogalaboina
+B.Tech CSE (AI & ML) | SR University
+Aspiring Software Engineer | Full-Stack & AI/ML Enthusiast
 
-My interests lie in building software applications, developing efficient frontend and backend solutions, working with databases, and exploring the practical applications of artificial intelligence. I am continuously strengthening my technical foundation in Python, JavaScript, web technologies, and modern development tools.
+Computer Science undergraduate specializing in AI & ML, focused on building scalable full-stack applications — from clean frontends to robust backends and databases.
 
-Driven by curiosity and a commitment to continuous improvement, I focus on developing my programming abilities, sharpening my problem-solving skills, and gaining practical experience through hands-on learning. My goal is to contribute to meaningful technology projects and grow into a well-rounded Software Engineer.
+Skilled in Python, JavaScript, and modern web technologies, with a strong focus on clean code, problem-solving, and hands-on learning.
+
+My goal: contribute to real-world projects and grow into a well-rounded Software Engineer.
+
+Learning continuously. Building consistently. Growing every day.
 
 ### Technical Skills
 
