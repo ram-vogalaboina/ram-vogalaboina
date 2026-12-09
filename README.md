@@ -2,12 +2,9 @@
   <img src="github-banner.png" width="100%" alt="Ram Vogalaboina GitHub Banner">
 </p>
 Hi there, I'm Ram! 👋
-
+Ram Vogalaboina
 ### B.Tech CSE (AI & ML) Student at SR University | Aspiring Software Engineer | Full Stack Development & AI/ML Enthusiast
 
-Ram Vogalaboina
-B.Tech CSE (AI & ML) | SR University
-Aspiring Software Engineer | Full-Stack & AI/ML Enthusiast
 
 Computer Science undergraduate specializing in AI & ML, focused on building scalable full-stack applications — from clean frontends to robust backends and databases.
 
